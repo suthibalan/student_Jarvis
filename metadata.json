@@ -1,0 +1,6 @@
+{
+  "name": "Student_JARVIS",
+  "description": "Advanced Multilingual AI Study Assistant & Learning Companion featuring interactive STEM tutoring, coding & debugging, homework guidance, exam prep, mock tests, and career planning.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
